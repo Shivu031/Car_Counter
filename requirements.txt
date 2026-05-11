@@ -1,0 +1,5 @@
+cvzone
+numpy
+ultralytics
+scikit-image
+filterpy
